@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MVP Forge LLC — Knoxville, Tennessee</title>
+<meta name="description" content="MVP Forge LLC — established October 1, 2026 in Knoxville, Tennessee. We create things you never knew you needed.">
+<style>
+  :root{
+    --gold-hi:#fff3c4; --gold-1:#f6d365; --gold-2:#d4af37; --gold-3:#aa8a2e; --gold-deep:#7a5c14;
+    --ink:#0a0a0a; --panel:#111111; --line:#2a2a2a; --text:#e9e4d8; --muted:#b8b09c;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--ink); color:var(--text); font-family:Georgia,'Times New Roman',serif; line-height:1.6;}
+  .wrap{max-width:880px; margin:0 auto; padding:48px 24px 64px; text-align:center;}
+
+  /* Gold ingot wordmark */
+  .wordmark{
+    font-size:clamp(2.6rem,9vw,5.2rem); font-weight:900; letter-spacing:.04em; line-height:1.05;
+    background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold-1) 28%,var(--gold-2) 52%,var(--gold-deep) 78%,var(--gold-1) 100%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+    text-shadow:0 2px 0 rgba(0,0,0,.55);
+    filter:drop-shadow(0 3px 6px rgba(0,0,0,.6));
+    position:relative; overflow:hidden;
+  }
+  .wordmark::after{
+    content:""; position:absolute; inset:0;
+    background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 48%,transparent 62%);
+    transform:translateX(-120%); animation:shine 5.5s ease-in-out infinite;
+    -webkit-background-clip:text; background-clip:text;
+  }
+  @keyframes shine{0%,55%{transform:translateX(-120%);} 85%,100%{transform:translateX(120%);}}
+  @media (prefers-reduced-motion: reduce){ .wordmark::after{animation:none;} }
+  .llc{display:block; font-size:clamp(1rem,3.4vw,1.5rem); letter-spacing:.55em; margin-top:.35em; text-indent:.55em;}
+
+  /* Gold strip — a row of ingots */
+  .ingots{display:flex; gap:8px; justify-content:center; margin:30px auto 8px; max-width:640px;}
+  .ingot{
+    flex:1; height:26px; border-radius:4px;
+    background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold-1) 30%,var(--gold-2) 60%,var(--gold-3) 100%);
+    box-shadow:inset 0 2px 2px rgba(255,255,255,.65), inset 0 -3px 4px rgba(0,0,0,.35), 0 3px 6px rgba(0,0,0,.55);
+    transform:perspective(300px) rotateX(18deg);
+  }
+  .strip{height:4px; max-width:640px; margin:14px auto 0; border-radius:2px;
+    background:linear-gradient(90deg,transparent,var(--gold-2) 15%,var(--gold-hi) 50%,var(--gold-2) 85%,transparent);}
+
+  .established{margin-top:26px; color:var(--muted); letter-spacing:.18em; text-transform:uppercase; font-size:.85rem;}
+  .tagline{margin:34px auto 0; max-width:620px; font-size:clamp(1.15rem,3.6vw,1.45rem); font-style:italic; color:var(--text);}
+  .about{margin:22px auto 0; max-width:620px; color:var(--muted); font-size:1.02rem;}
+
+  h2{margin-top:56px; font-size:1rem; letter-spacing:.35em; text-transform:uppercase; color:var(--gold-1); text-indent:.35em;}
+  .brands{list-style:none; margin:20px auto 0; max-width:560px;}
+  .brands li{
+    padding:13px 10px; border-bottom:1px solid var(--line); font-size:1.12rem; letter-spacing:.06em;
+  }
+  .brands li:first-child{border-top:1px solid var(--line);}
+
+  .soon{
+    margin:26px auto 0; display:inline-block; padding:16px 34px; border:1px solid var(--gold-3); border-radius:8px;
+    background:linear-gradient(180deg,#171410,#0d0c09); color:var(--gold-1);
+    font-size:1.05rem; letter-spacing:.28em; text-transform:uppercase; text-indent:.28em;
+    box-shadow:inset 0 1px 0 rgba(246,211,101,.35), 0 4px 10px rgba(0,0,0,.5);
+  }
+
+  .contact{margin-top:56px;}
+  .btn{
+    display:inline-block; padding:14px 30px; border-radius:8px; text-decoration:none; font-family:inherit;
+    font-size:1rem; letter-spacing:.08em; color:#1a1405;
+    background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold-1) 35%,var(--gold-2) 100%);
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 4px 8px rgba(0,0,0,.55);
+    transition:transform .12s ease, box-shadow .12s ease;
+  }
+  .btn:active{transform:translateY(1px); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 2px 4px rgba(0,0,0,.55);}
+  .btn:focus-visible{outline:3px solid var(--gold-1); outline-offset:3px;}
+
+  footer{margin-top:64px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; letter-spacing:.08em;}
+</style>
+</head>
+<body>
+  <main class="wrap">
+    <h1 class="wordmark">MVP FORGE<span class="llc">LLC</span></h1>
+
+    <div class="ingots" aria-hidden="true">
+      <div class="ingot"></div><div class="ingot"></div><div class="ingot"></div><div class="ingot"></div><div class="ingot"></div>
+    </div>
+    <div class="strip" aria-hidden="true"></div>
+
+    <p class="established">Established October 1, 2026 &middot; Knoxville, Tennessee</p>
+
+    <p class="tagline">&ldquo;We create things we didn&rsquo;t know we wanted &mdash; things you never knew you needed.&rdquo;</p>
+    <p class="about">MVP Forge LLC is a Knoxville company building practical products &mdash; apps, games, books, and services &mdash; forged one at a time, and built to be worth more than they cost.</p>
+
+    <h2>From the Forge</h2>
+    <ul class="brands">
+      <li>Weekend Wiings</li>
+      <li>AnchorFare</li>
+      <li>VeriWISP</li>
+      <li>ReturnSnap</li>
+      <li>The Flip Year</li>
+      <li>Cherishwyn</li>
+      <li>PawsPort</li>
+    </ul>
+
+    <h2>On the Anvil</h2>
+    <p><span class="soon">Products Coming Soon</span></p>
+
+    <div class="contact">
+      <a class="btn" href="mailto:wkndwiings@gmail.com">Contact MVP Forge LLC</a>
+    </div>
+
+    <footer>
+      MVP Forge LLC &middot; Knoxville, Tennessee<br>
+      &copy; 2026 MVP Forge LLC. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>
