@@ -87,6 +87,28 @@
   .btn:active{transform:translateY(1px); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 2px 4px rgba(0,0,0,.55);}
   .btn:focus-visible{outline:3px solid var(--gold-1); outline-offset:3px;}
 
+
+  /* Brand spotlights (staged) */
+  .spotlights{margin:22px auto 0; max-width:640px; display:grid; gap:22px;}
+  .spot{
+    border:1px solid var(--gold-3); border-radius:10px; padding:26px 22px 24px;
+    background:linear-gradient(180deg,#14110a,#0b0a07);
+    box-shadow:inset 0 1px 0 rgba(246,211,101,.25), 0 4px 12px rgba(0,0,0,.5);
+  }
+  .spot img.insignia{width:92px; height:92px; border-radius:18px; box-shadow:0 3px 8px rgba(0,0,0,.55);}
+  .medallion{
+    width:92px; height:92px; margin:0 auto; border-radius:50%;
+    border:2px solid var(--gold-2); outline:1px solid var(--gold-deep); outline-offset:3px;
+    background:radial-gradient(circle at 35% 30%, #1d190e, #0a0906 70%);
+    display:flex; align-items:center; justify-content:center;
+    font-size:1.7rem; font-weight:900; letter-spacing:.05em;
+    background-color:#0d0b07;
+    color:var(--gold-1); text-shadow:0 0 8px rgba(212,175,55,.4);
+  }
+  .spot h3{margin-top:16px; font-size:1.35rem; letter-spacing:.14em; text-transform:uppercase; color:var(--gold-1);}
+  .spot .what{margin-top:10px; color:var(--text); font-size:1.02rem;}
+  .spot .who{margin-top:8px; color:var(--muted); font-size:.97rem; font-style:italic;}
+  .spot .btn{margin-top:16px;}
   footer{margin-top:64px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; letter-spacing:.08em;}
 </style>
 </head>
@@ -122,6 +144,31 @@
       <li>Cherishwyn</li>
       <li>PawsPort</li>
     </ul>
+
+
+    <h2>Inside the Forge</h2>
+    <div class="filigree filigree-sm" aria-hidden="true">&#10087;</div>
+    <div class="spotlights">
+      <div class="spot">
+        <div class="medallion" aria-hidden="true">V</div>
+        <h3>VeriWISP</h3>
+        <p class="what">Verified Written Information Security Plans. VeriWISP builds the written information security plan the FTC Safeguards Rule requires &mdash; built for the business, and kept current all year.</p>
+        <p class="who">For tax professionals, mortgage professionals, and every business the Safeguards Rule covers.</p>
+      </div>
+      <div class="spot">
+        <div class="medallion" aria-hidden="true">FY</div>
+        <h3>The Flip Year</h3>
+        <p class="what">Heavy-cotton tees for the generation born in 1972 &mdash; the class flipping the calendar on its own terms. Bold designs, full print, made to be worn loud.</p>
+        <p class="who">For everybody who came up in &rsquo;72 &mdash; and everyone who knows them.</p>
+        <a class="btn" href="https://www.etsy.com/shop/THEFLIPYEAR">Shop The Flip Year on Etsy</a>
+      </div>
+      <div class="spot">
+        <img class="insignia" src="assets/returnsnap-icon.png" alt="ReturnSnap insignia">
+        <h3>ReturnSnap</h3>
+        <p class="what">Returns, handled. A customer return portal with photo verification and one merchant dashboard that keeps every return in a single place &mdash; no lost packages, no guesswork.</p>
+        <p class="who">For online stores on Shopify and WordPress with WooCommerce.</p>
+      </div>
+    </div>
 
     <h2>On the Anvil</h2>
     <div class="filigree filigree-sm" aria-hidden="true">&#10087;</div>
