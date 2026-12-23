@@ -33,9 +33,9 @@
   /* Gold ingot wordmark */
   .wordmark{
     font-size:clamp(2.6rem,9vw,5.2rem); font-weight:900; letter-spacing:.04em; line-height:1.05;
-    background:linear-gradient(180deg,var(--gold-hi) 0%,var(--gold-1) 28%,var(--gold-2) 52%,var(--gold-deep) 78%,var(--gold-1) 100%);
+    background:linear-gradient(180deg,#fff8d6 0%,var(--gold-hi) 16%,var(--gold-1) 36%,#a87f22 52%,#6e5312 60%,var(--gold-2) 74%,var(--gold-1) 88%,#fff0ae 100%);
     -webkit-background-clip:text; background-clip:text; color:transparent;
-    filter:drop-shadow(0 3px 6px rgba(0,0,0,.6));
+    filter:drop-shadow(0 1px 0 rgba(255,240,180,.35)) drop-shadow(0 3px 0 rgba(84,62,10,.9)) drop-shadow(0 6px 8px rgba(0,0,0,.7));
     position:relative; overflow:hidden;
   }
   .wordmark::after{
@@ -122,9 +122,6 @@
     <h1 class="wordmark">MVP FORGE<span class="llc">LLC</span></h1>
     <div class="filigree" aria-hidden="true">&#10022; &#10087; &#10022;</div>
 
-    <div class="ingots" aria-hidden="true">
-      <div class="ingot"></div><div class="ingot"></div><div class="ingot"></div><div class="ingot"></div><div class="ingot"></div>
-    </div>
     <div class="strip" aria-hidden="true"></div>
 
     <p class="established">Established October 1, 2026 &middot; Knoxville, Tennessee</p>
