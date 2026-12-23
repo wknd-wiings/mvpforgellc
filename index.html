@@ -87,6 +87,21 @@
   .btn:active{transform:translateY(1px); box-shadow:inset 0 1px 0 rgba(255,255,255,.8), 0 2px 4px rgba(0,0,0,.55);}
   .btn:focus-visible{outline:3px solid var(--gold-1); outline-offset:3px;}
 
+
+  /* From the Forge — two-column pressable link tiles */
+  .forge-grid{display:grid; grid-template-columns:1fr 1fr; gap:12px; max-width:640px; margin:22px auto 0; text-align:center;}
+  @media (max-width:560px){ .forge-grid{grid-template-columns:1fr;} }
+  .forge-link{
+    display:block; padding:15px 12px; border-radius:8px; text-decoration:none;
+    color:var(--gold-1); font-weight:700; letter-spacing:.06em; font-size:1.02rem;
+    background:linear-gradient(180deg,#241d0d,#14100a);
+    border:1px solid var(--gold-3);
+    box-shadow:inset 0 1px 0 rgba(246,211,101,.35), 0 3px 6px rgba(0,0,0,.5);
+    transition:transform .12s ease, box-shadow .12s ease, background .12s ease;
+  }
+  .forge-link:hover{background:linear-gradient(180deg,#2e2511,#181308);}
+  .forge-link:active{transform:translateY(1px); box-shadow:inset 0 1px 0 rgba(246,211,101,.2), 0 1px 2px rgba(0,0,0,.5);}
+  .forge-link:focus-visible{outline:2px solid var(--gold-hi); outline-offset:2px;}
   footer{margin-top:64px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:.9rem; letter-spacing:.08em;}
 </style>
 </head>
@@ -110,13 +125,17 @@
 
     <h2>From the Forge</h2>
     <div class="filigree filigree-sm" aria-hidden="true">&#10087;</div>
-    <ul class="brands">
-      <li>Weekend Wiings</li>
-      <li>AnchorFare</li>
-      <li>LOA &amp; Behold</li>
-      <li>Cherishwyn</li>
-      <li>PawsPort</li>
-    </ul>
+    <div class="forge-grid">
+      <a class="forge-link" href="https://weekendwiings.com">Weekend Wiings</a>
+      <a class="forge-link" href="https://anchorfare.com">AnchorFare</a>
+      <a class="forge-link" href="https://loaandbehold.com">LOA &amp; Behold</a>
+      <a class="forge-link" href="https://www.etsy.com/shop/CHERISHWYN">Cherishwyn</a>
+      <a class="forge-link" href="https://www.etsy.com/listing/4627485327/pawsport-pet-care-passport-custom">PawsPort</a>
+      <a class="forge-link" href="https://www.etsy.com/listing/4635918503/personalized-wedding-planner-pdf-lets">Wedding Planner Book</a>
+      <a class="forge-link" href="https://www.etsy.com/listing/4636280017/notion-workspace-system-build-guide-10">Notion Workspace Guide</a>
+      <a class="forge-link" href="https://www.etsy.com/listing/4635922992/budget-planner-spreadsheet-for-excel-and">Budget &amp; Finance Pack</a>
+      <a class="forge-link" href="https://www.etsy.com/listing/4627500268/side-gig-driver-tax-kit-includes-got-a">Gig Driver Tax Kit</a>
+    </div>
 
     <h2>On the Anvil</h2>
     <div class="filigree filigree-sm" aria-hidden="true">&#10087;</div>
