@@ -15,13 +15,21 @@
 
   /* Gold border frame around the whole page */
   .frame{
-    position:relative; max-width:960px; margin:0 auto; padding:56px 28px 64px; text-align:center;
+    position:relative; overflow:hidden; max-width:960px; margin:0 auto; padding:56px 28px 64px; text-align:center;
     background:var(--ink);
     border:2px solid var(--gold-2);
     outline:1px solid var(--gold-deep); outline-offset:6px;
     box-shadow:0 0 0 8px #050505, 0 0 42px rgba(212,175,55,.14), inset 0 0 60px rgba(0,0,0,.65);
   }
   .corner{position:absolute; color:var(--gold-2); font-size:26px; line-height:1; text-shadow:0 0 8px rgba(212,175,55,.45); pointer-events:none;}
+
+  /* Forge art backdrop — transparent anvil keyframe (Douglas, Dec 26) */
+  .bg-art{
+    position:absolute; inset:0; z-index:0; pointer-events:none;
+    background:url('anvil-bg.webp') center 36% / auto 97% no-repeat;
+    opacity:.21;
+  }
+  .frame > *:not(.bg-art){position:relative; z-index:1;}
   .corner.tl{top:10px; left:14px;}
   .corner.tr{top:10px; right:14px; transform:scaleX(-1);}
   .corner.bl{bottom:10px; left:14px; transform:scaleY(-1);}
@@ -107,6 +115,7 @@
 </head>
 <body>
   <main class="frame">
+    <div class="bg-art" aria-hidden="true"></div>
     <span class="corner tl" aria-hidden="true">&#10087;</span>
     <span class="corner tr" aria-hidden="true">&#10087;</span>
     <span class="corner bl" aria-hidden="true">&#10087;</span>
