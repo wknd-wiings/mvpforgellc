@@ -26,8 +26,12 @@
   /* Forge art backdrop — transparent anvil keyframe (Douglas, Dec 26) */
   .bg-art{
     position:absolute; inset:0; z-index:0; pointer-events:none;
-    background:url('anvil-bg.webp') center 36% / auto 97% no-repeat;
+    background:url('anvil-bg.webp') 32% 36% / auto 80% no-repeat;
     opacity:.21;
+  }
+  /* Narrow screens: shrink further and favor the arm so the forearm tattoo stays in the picture (Douglas, Dec 27) */
+  @media (max-width:640px){
+    .bg-art{background:url('anvil-bg.webp') 16% 26% / auto 60% no-repeat;}
   }
   .frame > *:not(.bg-art){position:relative; z-index:1;}
   .corner.tl{top:10px; left:14px;}
